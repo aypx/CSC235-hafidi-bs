@@ -1,3 +1,3 @@
-1. I chose to use the dropdown mernu as my first element because I thought it was a more aesthetically pleasing alternative to the normal HTML dropdown. I think this is something I see a lot of use cases for, as I've never quite liked dealing with the HTML dropdown menu with the <select> tag.
+1. I chose to use the list group component because i noticed that it could be a helpful way to highlight an element in a list, to make something more clear for the user.
 
-2. 
+2. I utilized the carousel component because I think its a pretty good way to be able to display several omages for a user, while maintaining a certain size. This is helpful if you want a user to have the ability to view many photos, and they don't need to view them all at once.
