@@ -1,3 +1,3 @@
-1. I chose to use the list group component because i noticed that it could be a helpful way to highlight an element in a list, to make something more clear for the user.
+1. I chose to use the list group component because I noticed that it could be a helpful way to highlight an element in a list, to make something more clear for the user. I chose to use the example component which highlights the first element in the list group. I also noticed that the radius applied to the box around the list group adds for a nice stylistic touch.
 
 2. I utilized the carousel component because I think its a pretty good way to be able to display several omages for a user, while maintaining a certain size. This is helpful if you want a user to have the ability to view many photos, and they don't need to view them all at once.
